@@ -61,7 +61,7 @@ PII-Redaction-Tool/
 Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Prakashray-dev/PII_-Redaction-Tool.git
 ```
 
 Move into the project
